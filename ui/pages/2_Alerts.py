@@ -13,7 +13,7 @@ import streamlit as st  # noqa: E402
 from ui import data_access  # noqa: E402
 from ui.common import HANDLED_ERRORS, TABLE, setup_page, severity_filter  # noqa: E402
 
-RULES = ["Any", "SOC-001", "SOC-002", "SOC-003", "SOC-004"]
+RULES = ["Any", "SOC-001", "SOC-002", "SOC-003", "SOC-004", "SOC-005"]
 
 
 def render() -> None:
